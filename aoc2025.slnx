@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="aoc2025/aoc2025.vcxproj" Id="df6b3a44-c939-4b5a-9aaf-1c180769f554" />
+</Solution>
